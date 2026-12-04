@@ -111,3 +111,11 @@ MISC:
     slides: misc/generative-ai-make-something-new-slides.html
     notebook: misc/generative-ai-make-something-new-notebook.ipynb
     note: Guest lecture. Two live class activities, a tour of generative systems from grammars to LLMs, then the VAE in depth.
+
+  - week: 3
+    title: AI is cool (and lucrative)
+    topics: [what AI is, machine learning, self-play, reinforcement learning, careers in AI]
+    slides: misc/ai-is-cool-and-lucrative-slides.html
+    notebook: misc/ai-is-cool-and-lucrative-notebook.ipynb
+    demos: [tictactoe-self-play]
+    note: High school recruiting talk. A live phone game, then a neural network that teaches itself tic-tac-toe, then the B.S. in AI at Tennessee Tech.
